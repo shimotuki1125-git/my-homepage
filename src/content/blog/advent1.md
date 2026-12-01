@@ -6,7 +6,7 @@ category: "記事"
 ---
 
 <p align="center">
-  <img src="/images/images/n.png" width="700">
+  <img src="/images/n.png" width="700">
 </p>
 
 # Museを使おう！
